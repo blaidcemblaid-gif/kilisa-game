@@ -1,0 +1,31 @@
+/* ===== RESET ===== */
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+.hidden { display:none; }
+
+/* ===== BODY ===== */
+body { background: linear-gradient(to right, #6a11cb, #2575fc); color:#fff; min-height:100vh; display:flex; justify-content:center; align-items:center; }
+#container { width:95%; max-width:800px; background: rgba(0,0,0,0.7); border-radius:15px; padding:20px; box-shadow:0 0 15px #000; text-align:center; }
+
+/* ===== CAPA ===== */
+#capa img { width:100px; margin-bottom:10px; }
+#capa h1 { font-size:24px; margin-bottom:5px; }
+#capa h3 { font-size:16px; font-weight:normal; margin-bottom:15px; }
+#capa p { margin:10px 0; }
+#capa ul { text-align:left; margin:10px auto; max-width:300px; }
+#capa button { padding:10px 20px; font-size:16px; margin:5px; border:none; border-radius:8px; cursor:pointer; background:#ffb800; color:#000; transition:0.3s; }
+#capa button:hover { background:#ffd633; }
+
+/* ===== INPUT ===== */
+#nome-jogador input { padding:10px; width:80%; border-radius:8px; border:none; margin-bottom:10px; }
+
+/* ===== QUIZ ===== */
+#jogo h2 { margin-bottom:10px; }
+#pergunta-box { background: rgba(255,255,255,0.1); padding:15px; border-radius:10px; margin-bottom:10px; }
+.opcoes button { display:block; width:100%; margin:5px 0; padding:10px; font-size:16px; border-radius:8px; border:none; cursor:pointer; transition:0.3s; }
+.opcoes button:hover { opacity:0.8; }
+#cronometro, #vidas { font-weight:bold; margin-bottom:10px; }
+#mensagem { margin:15px 0; font-size:16px; }
+
+/* ===== RODAPÉ ===== */
+footer { text-align:center; margin-top:20px; font-size:12px; opacity:0.8; }
+#logoFooter { width:50px; margin-top:5px; }

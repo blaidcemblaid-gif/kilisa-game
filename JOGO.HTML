@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Kilisa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="container">
+
+  <!-- ========== CAPA ========== -->
+  <div id="capa">
+    <img src="logo.png" alt="Logotipo do Centro" id="logo">
+    <h1>Centro de Estudos e Formação Profissional Kilisa e Habilidade</h1>
+    <h3>"Venha aprender connosco!"</h3>
+    <p>Bem-vindo ao Quiz Kilisa!</p>
+    <p> Jogue até ao fim e ganhe!
+Conclua o Quiz Kilisa e receba 30% de desconto na taxa de inscrição (1000 Mts).
+ Partilhe com amigos e faça parte da geração que aposta na formação profissional.
+ Oferta válida até 13 de Março de 2026.</p>
+    
+    <button id="toggleCursos">Mostrar Cursos</button>
+    <ul id="listaCursos" style="display:none;">
+      <li>Informática</li>
+      <li>Culinária</li>
+      <li>Inglês</li>
+      <li>Eletricidade Instaladora</li>
+      <li>Corte e Costura</li>
+      <li>Gestão de Recursos Humanos</li>
+      <li>Psicopedagogia</li>
+      <li>Assistente Administrativo</li>
+      <li>Educação Infantil</li>
+      <li>Montagem e Reparação de Computadores</li>
+    </ul>
+
+    <p>Para mais informações, entre em contato conosco.</p>
+    <button id="btnAcessar">Acessar o Jogo</button>
+
+    <footer>
+      Rua do Rovuma, 2º Bairro, Chókwè<br>
+      Centro de Estudos e Formação Profissional Kilisa e Habilidade
+      <br><img src="logo.png" width="350" alt="Logotipo" id="logoFooter">
+    </footer>
+  </div>
+
+  <!-- ========== PÁGINA DE NOME DO JOGADOR ========== -->
+  <div id="nome-jogador" class="hidden">
+    <h2>Digite seu nome completo para iniciar o Quiz</h2>
+    <input type="text" id="nome" placeholder="Nome completo">
+    <br>
+    <button id="btnIniciar">Iniciar Quiz</button>
+  </div>
+
+  <!-- ========== QUIZ ========== -->
+  <div id="jogo" class="hidden">
+    <h2 id="nivel-titulo"></h2>
+    <div id="cronometro">Tempo: 30s</div>
+    <div id="vidas">Vidas: 3</div>
+    <div id="pergunta-box"></div>
+    <div class="opcoes"></div>
+    <div id="mensagem"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
